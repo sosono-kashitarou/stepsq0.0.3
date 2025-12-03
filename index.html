@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>stepsq_0.03</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="sequencer-app-container">
+  <header class="app-header">
+    <h1>Step Sequencer</h1>
+  </header>
+  
+  <div class="controls-bar">
+    <div class="control-group transport-controls">
+      <button id="play-btn" class="ctrl-btn play-btn">▶ Play</button>
+      <button id="stop-btn" class="ctrl-btn stop-btn">■ Stop</button>
+    </div>
+
+    <div class="control-group setting-params">
+      <div class="param-unit">
+        <label>BPM</label>
+        <input type="number" id="tempo-input" min="60" max="240" value="120">
+      </div>
+      
+      <div class="param-unit">
+        <label>Volume</label>
+        <input type="range" id="master-volume" min="0" max="1" step="0.01" value="0.5">
+      </div>
+
+      <div class="param-unit">
+        <label>Kit</label>
+        <select id="kit-select" class="select-kit">
+          <option value="standard">Standard</option>
+          <option value="8bit">8-Bit Chip</option>
+          <option value="soft">Soft Electric</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="control-group tool-buttons">
+      <button id="clear-btn" class="ctrl-btn clear-btn">Clear All</button>
+    </div>
+  </div>
+
+  <div class="sequencer-main">
+    <div class="track-labels">
+      <div class="track-name">Hi-Hat</div>
+      <div class="track-name">Snare</div>
+      <div class="track-name">Kick</div>
+      <div class="track-name">Bass</div>
+      <div class="track-name">Synth</div>
+    </div>
+    
+    <div id="grid" class="step-grid"></div>
+  </div>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
